@@ -6,3 +6,4 @@ You can change the difficulty according to your standards (easy, normal and hard
 You can choose a name to write and when you die it will have a game over screen Eg. Unlucky George you died!
 
 
+
